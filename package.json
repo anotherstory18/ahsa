@@ -1,0 +1,21 @@
+{
+  "name": "hospital-queue-slip-generator",
+  "version": "1.0.0",
+  "description": "Simple hospital queue and OPD slip generator prototype",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "hospital",
+    "express",
+    "queue",
+    "opd"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
